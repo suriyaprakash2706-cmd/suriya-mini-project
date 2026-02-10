@@ -3,7 +3,8 @@ import requests
 import pandas as pd
 from datetime import datetime
 
-API_KEY = "YOUR_API_KEY_HERE"
+API_KEY = "3f1b9a8c7d6e5f1234567890abcd"
+
 
 st.title("🌦 Real-Time Weather Analytics Dashboard")
 
